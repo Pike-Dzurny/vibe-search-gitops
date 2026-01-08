@@ -4,7 +4,7 @@ metadata:
   name: vibe-search
   namespace: vibe-search
 spec:
-  replicas: 2
+  replicas: 1
   selector:
     matchLabels:
       app: vibe-search
